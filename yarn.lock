@@ -1831,7 +1831,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cucumber/messages@npm:32.3.1, @cucumber/messages@npm:>=31.0.0 <33":
+"@cucumber/messages@npm:35.0.0":
+  version: 35.0.0
+  resolution: "@cucumber/messages@npm:35.0.0"
+  checksum: 10/2733a6b23ca269c1838b8640481c98b094b0dc68318ae27dd6b842fca89159e860a36a524af0e597a5205527674da0b89d3ca0034ebf825e55cdb0e77ffe1866
+  languageName: node
+  linkType: hard
+
+"@cucumber/messages@npm:>=31.0.0 <33":
   version: 32.3.1
   resolution: "@cucumber/messages@npm:32.3.1"
   dependencies:
@@ -5834,14 +5841,14 @@ __metadata:
   linkType: hard
 
 "codeceptjs@npm:^4.2.2":
-  version: 4.2.5
-  resolution: "codeceptjs@npm:4.2.5"
+  version: 4.2.10
+  resolution: "codeceptjs@npm:4.2.10"
   dependencies:
     "@codeceptjs/configure": "npm:^4.0.0-beta.4"
     "@codeceptjs/helper": "npm:2.0.4"
     "@cucumber/cucumber-expressions": "npm:18"
     "@cucumber/gherkin": "npm:38.0.0"
-    "@cucumber/messages": "npm:32.3.1"
+    "@cucumber/messages": "npm:35.0.0"
     "@jridgewell/trace-mapping": "npm:^0.3.31"
     "@modelcontextprotocol/sdk": "npm:^1.26.0"
     "@xmldom/xmldom": "npm:^0.9.12"
@@ -5853,14 +5860,14 @@ __metadata:
     cheerio: "npm:^1.0.0"
     chokidar: "npm:^5.0.0"
     commander: "npm:15.0.0"
-    cross-spawn: "npm:7.0.6"
+    cross-spawn: "npm:7.1.2"
     css-to-xpath: "npm:0.1.0"
     csstoxpath: "npm:1.6.0"
     envinfo: "npm:7.21.0"
     escape-string-regexp: "npm:4.0.0"
     figures: "npm:3.2.0"
     fn-args: "npm:4.0.0"
-    fs-extra: "npm:11.3.3"
+    fs-extra: "npm:11.4.1"
     fuse.js: "npm:^7.0.0"
     glob: "npm:>=9.0.0 <14"
     html-minifier-terser: "npm:7.2.0"
@@ -5893,7 +5900,7 @@ __metadata:
     codeceptjs: bin/codecept.js
     codeceptjs-mcp: bin/mcp-server.js
     codeceptq: bin/codeceptq.js
-  checksum: 10/1b9525099b4ab1489f4eb9b4f1b71139a26b467bb3773210fe4e8afa833b7b52b160256e261a6937be092591e545bbe3ad5106b757a3a359fd57990621962f63
+  checksum: 10/16a5366317bd6bd4306220dfabbddb3277449c2475bfc5341edb857e986195d8e846dd01b093d2df99fb97c19c0170e4dd4d3ab449fefb4a6a87c10b61dd98ee
   languageName: node
   linkType: hard
 
@@ -6204,7 +6211,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cross-spawn@npm:7.0.6, cross-spawn@npm:^7.0.2, cross-spawn@npm:^7.0.3, cross-spawn@npm:^7.0.5, cross-spawn@npm:^7.0.6":
+"cross-spawn@npm:7.1.2":
+  version: 7.1.2
+  resolution: "cross-spawn@npm:7.1.2"
+  dependencies:
+    path-key: "npm:^3.1.0"
+    shebang-command: "npm:^2.0.0"
+    which: "npm:^2.0.1"
+  checksum: 10/04a29c96a6d2323485bc227bce1449be989bc574d53574f6edf49996b06d701c89aee8ddff58190aea30c127368e70cad11a0f1ee24f71a9debe243a354c0341
+  languageName: node
+  linkType: hard
+
+"cross-spawn@npm:^7.0.2, cross-spawn@npm:^7.0.3, cross-spawn@npm:^7.0.5, cross-spawn@npm:^7.0.6":
   version: 7.0.6
   resolution: "cross-spawn@npm:7.0.6"
   dependencies:
@@ -7965,18 +7983,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fs-extra@npm:11.3.3":
-  version: 11.3.3
-  resolution: "fs-extra@npm:11.3.3"
-  dependencies:
-    graceful-fs: "npm:^4.2.0"
-    jsonfile: "npm:^6.0.1"
-    universalify: "npm:^2.0.0"
-  checksum: 10/daeaefafbebe8fa6efd2fb96fc926f2c952be5877811f00a6794f0d64e0128e3d0d93368cd328f8f063b45deacf385c40e3d931aa46014245431cd2f4f89c67a
-  languageName: node
-  linkType: hard
-
-"fs-extra@npm:^11.4.1":
+"fs-extra@npm:11.4.1, fs-extra@npm:^11.4.1":
   version: 11.4.1
   resolution: "fs-extra@npm:11.4.1"
   dependencies:
