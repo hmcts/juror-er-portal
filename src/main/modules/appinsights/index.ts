@@ -1,6 +1,9 @@
+import { resourceFromAttributes } from '@opentelemetry/resources';
 import config from 'config';
 
 const appInsights = require('applicationinsights');
+
+const cloudRole = 'juror-er-portal';
 
 export class AppInsights {
   enable(): void {
@@ -10,9 +13,16 @@ export class AppInsights {
       return;
     }
 
-    appInsights.setup(connectionString).setAutoCollectConsole(true, true).setSendLiveMetrics(true).start();
+    const applicationInsights = appInsights
+      .setup(connectionString)
+      .setAutoCollectConsole(true, true)
+      .setSendLiveMetrics(true);
 
-    appInsights.defaultClient.context.tags[appInsights.defaultClient.context.keys.cloudRole] = 'juror-er-portal';
+    appInsights.defaultClient.config.azureMonitorOpenTelemetryOptions.resource = resourceFromAttributes({
+      'service.name': cloudRole,
+    });
+
+    applicationInsights.start();
 
     appInsights.defaultClient.trackTrace({
       message: 'App insights activated',
