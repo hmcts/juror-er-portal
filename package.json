@@ -8,7 +8,7 @@
   "scripts": {
     "start": "NODE_ENV=production tsx src/main/server.ts",
     "start:prod": "NODE_ENV=production tsx src/main/server.ts",
-    "start:dev": "nodemon --config nodemon.json",
+    "start:dev": "NODE_ENV=development nodemon --config nodemon.json",
     "lint": "stylelint **/*.scss -v -q && eslint . --ext .js,.ts && prettier --check .",
     "lint:fix": "prettier --write . .github && eslint --fix .",
     "build": "yarn webpack --config webpack.config.js",
