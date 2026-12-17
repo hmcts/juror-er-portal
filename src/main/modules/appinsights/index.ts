@@ -16,11 +16,12 @@ export class AppInsights {
     const applicationInsights = appInsights
       .setup(connectionString)
       .setAutoCollectConsole(true, true)
-      .setSendLiveMetrics(true);
-
-    appInsights.defaultClient.config.azureMonitorOpenTelemetryOptions.resource = resourceFromAttributes({
-      'service.name': cloudRole,
-    });
+      .setSendLiveMetrics(true)
+      .setAzureMonitorOptions({
+        resource: resourceFromAttributes({
+          'service.name': cloudRole,
+        }),
+      });
 
     applicationInsights.start();
 
