@@ -1,3 +1,5 @@
+import './instrumentation';
+
 import * as path from 'path';
 
 import * as bodyParser from 'body-parser';
@@ -8,7 +10,6 @@ import RateLimit from 'express-rate-limit';
 import { glob } from 'glob';
 
 import { HTTPError } from './HttpError';
-import { AppInsights } from './modules/appinsights';
 import { Helmet } from './modules/helmet';
 import { Logger } from './modules/logger';
 import { Nunjucks } from './modules/nunjucks';
@@ -32,7 +33,6 @@ app.locals.ENV = env;
 
 app.set('trust proxy', 1);
 new PropertiesVolume().enableFor(app);
-new AppInsights().enable();
 new Logger(config.get('logger')).initLogger(app);
 new Nunjucks(developmentMode).enableFor(app);
 // secure the application by adding various HTTP headers to its responses
